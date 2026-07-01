@@ -19,6 +19,8 @@ updates:
       # miss tag on v1.19.0 in 2019
       # See https://pkg.go.dev/github.com/exoscale/egoscale?tab=versions
       - dependency-name: "github.com/exoscale/egoscale"
+    cooldown:
+      default-days: 7
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -27,3 +29,5 @@ updates:
       dev-dependencies:
         patterns:
           - "*"
+    cooldown:
+      default-days: 7
